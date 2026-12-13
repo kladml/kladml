@@ -77,7 +77,7 @@ all = [
 
 [project.urls]
 Homepage = "https://github.com/kladml/kladml"
-Documentation = "https://docs.klad.ml"
+Documentation = "https://docs.kladml.marrusso.dev/"
 Repository = "https://github.com/kladml/kladml.git"
 Issues = "https://github.com/kladml/kladml/issues"
 

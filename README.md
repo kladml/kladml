@@ -205,4 +205,4 @@ pytest
 
 MIT — see [LICENSE](LICENSE).
 
-**[Documentation](https://docs.klad.ml)** · **[PyPI](https://pypi.org/project/kladml/)**
+**[Documentation](https://docs.kladml.marrusso.dev/)** · **[PyPI](https://pypi.org/project/kladml/)**

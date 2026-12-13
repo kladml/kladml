@@ -1,5 +1,5 @@
 site_name: KladML
-site_url: https://docs.klad.ml
+site_url: https://docs.kladml.marrusso.dev/
 site_description: Build ML pipelines with pluggable backends. Simple. Modular. Yours.
 repo_url: https://github.com/kladml/kladml
 repo_name: kladml/kladml
