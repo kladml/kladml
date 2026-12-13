@@ -2,6 +2,10 @@
 
 **Universal MLOps: Zero to Training in 60 Seconds**
 
+> **Status: experimental, unmaintained since February 2026.** These pages describe the last release
+> (0.13.1). Some commands below are older than the code; the
+> [README](https://github.com/kladml/kladml#readme) is the source of truth.
+
 ---
 
 ## What is KladML?
@@ -22,7 +26,7 @@ KladML is a modular SDK for building production-ready machine learning pipelines
 pip install kladml
 
 # Full CLI with TUI
-pip install "kladml[cli]"
+pip install "kladml[all]"
 ```
 
 ## Quick Start

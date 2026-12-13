@@ -4,7 +4,10 @@ What's coming in future versions of KladML.
 
 ---
 
-## Current Version: v0.5.x
+## Last release: v0.13.1 (January 2026)
+
+> Development stopped in February 2026. Everything below is the plan as it stood then, kept for
+> the record: items marked as done shipped, the rest did not.
 
 ### ✅ Available Now
 

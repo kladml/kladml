@@ -206,7 +206,7 @@ runner = ExperimentRunner(storage=S3Storage("my-bucket"))
 If you are running KladML in a lightweight environment (e.g. CI/CD, Scripts, Notebooks) where you don't need the TUI:
 
 - **Core (`pip install kladml`)**: Installs only essential ML logic and models.
-- **Full CLI (`pip install "kladml[cli]"`)**: Includes the TUI and rich terminal formatting.
+- **Full suite (`pip install "kladml[all]"`)**: Includes the TUI and rich terminal formatting.
 
 ### Modular Design
 KladML uses a modular interface-based design. This ensures your training code is decoupled from the underlying storage or tracking implementation, keeping your codebase clean and testable.

@@ -10,7 +10,7 @@ KladML organizes work in a 4-level hierarchy:
 Workspace > Projects > Family > Experiment > Run
 ```
 
-- **Project**: Top-level container (e.g., `sentinella`)
+- **Project**: Top-level container (e.g., `demo`)
 - **Family**: Groups related experiments (e.g., `glucose_forecasting`)
 - **Experiment**: A specific model/approach (e.g., `gluformer_v4`)
 - **Run**: Single training execution with specific params
@@ -96,7 +96,7 @@ kladml family create -p <project> -n <name> [-d DESCRIPTION]
 **Example:**
 
 ```bash
-kladml family create -p sentinella -n glucose_forecasting -d "Blood glucose prediction models"
+kladml family create -p demo -n glucose_forecasting -d "Blood glucose prediction models"
 ```
 
 ### `kladml family list`
@@ -130,7 +130,7 @@ kladml experiment create -p <project> -f <family> -n <name>
 **Example:**
 
 ```bash
-kladml experiment create -p sentinella -f glucose_forecasting -n gluformer_v4
+kladml experiment create -p demo -f glucose_forecasting -n gluformer_v4
 ```
 
 ### `kladml experiment list`
@@ -266,7 +266,7 @@ kladml train single [OPTIONS]
 **Example:**
 
 ```bash
-kladml train single --model gluformer --data train.h5 --project sentinella --experiment v1
+kladml train single --model gluformer --data train.h5 --project demo --experiment v1
 ```
 
 ---
@@ -284,7 +284,7 @@ The configuration file must define lists of values for grid search.
 **Example:**
 
 ```bash
-kladml train grid --model gluformer --config grid.yaml --project sentinella --experiment tuning
+kladml train grid --model gluformer --config grid.yaml --project demo --experiment tuning
 ```
 
 ---

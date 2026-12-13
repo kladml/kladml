@@ -137,7 +137,9 @@ Target: [160, 175, 190, 200, 195]
 
 ---
 
-## Configurazione Netcaring
+## Configurazione di riferimento
+
+Una configurazione di partenza per il modello, usata negli esperimenti di questo repository.
 
 ### Specifiche Tecniche - Foundation Model v1
 
@@ -166,11 +168,8 @@ Target: [160, 175, 190, 200, 195]
 
 ### Dataset
 
-| Split | Serie | Samples | Note |
-|-------|-------|---------|------|
-| Train | 6,317 | ~516K | CGM University of Michigan |
-| Validation | 603 | ~52K | |
-| Test | ~600 | ~50K | |
+I benchmark pubblici del paper (REPLACE-BG, OhioT1DM) sono il punto di partenza consigliato:
+i dati CGM reali non fanno parte di questo repository né della distribuzione.
 
 ---
 
@@ -219,7 +218,7 @@ Questo permette decisioni cliniche informate: intervenire solo quando la previsi
 
 ---
 
-*Implementazione Netcaring basata sul lavoro originale dell'Università del Michigan, adattata per il progetto Sentinella.*
+*Implementazione basata sul lavoro originale dell'Università del Michigan.*
 
 ---
 

@@ -32,7 +32,7 @@ def create_experiment(
     Create a new experiment under a project and family.
     
     Example:
-        kladml experiment create -p sentinella -f glucose_forecasting -n gluformer_v4
+        kladml experiment create -p demo -f glucose_forecasting -n gluformer_v4
     """
     try:
         # Check if project exists
@@ -79,7 +79,7 @@ def list_experiments(
     List all experiments in a project (grouped by family).
     
     Example:
-        kladml experiment list -p sentinella
+        kladml experiment list -p demo
     """
     try:
         if family:

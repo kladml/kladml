@@ -28,7 +28,7 @@ class CheckpointManager:
             └── metadata.json
     
     Example:
-        >>> manager = CheckpointManager("sentinella", "gluformer_v1")
+        >>> manager = CheckpointManager("demo", "gluformer_v1")
         >>> manager.save_checkpoint(model, optimizer, epoch=5, metrics={"val_loss": 0.1})
         >>> model, optimizer, epoch, metrics = manager.load_checkpoint("best")
     """

@@ -8,6 +8,10 @@ them.
 > KladML was written in early 2026 as the training harness behind an edge-AI project. That project
 > shipped; this repository stopped there. It stays public as a record of the interfaces it settled
 > on — storage, config, tracking and publishing, each behind an abstract class you can swap.
+>
+> It also tracked the six architectures of the
+> [OrchID-OSR](https://osr.marrusso.dev) thesis experiments, which is what the numbers in that work
+> were recorded with.
 
 ---
 

@@ -9,7 +9,7 @@ This guide will get you up and running with KladML in under 5 minutes.
 pip install kladml
 
 # Full CLI with Terminal UI
-pip install "kladml[cli]"
+pip install "kladml[all]"
 ```
 
 ### Verify Installation

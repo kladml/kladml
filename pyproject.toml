@@ -1,10 +1,10 @@
 [project]
 name = "kladml"
 dynamic = ["version"]
-description = "KladML SDK - Enterprise-grade MLOps toolkit"
+description = "Training and experiment tracking for small teams: PyTorch + Accelerate, config-as-code, MLflow"
 readme = "README.md"
 authors = [
-    {name = "KladML Team", email = "marcello@netcaring.com"},
+    {name = "Marcello Russo", email = "mar-russo@outlook.com"},
 ]
 license = "MIT"
 classifiers = [

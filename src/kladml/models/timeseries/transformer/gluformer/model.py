@@ -41,7 +41,7 @@ class GluformerModel(TransformerModel):
         >>> from kladml.models.timeseries.transformer.gluformer import GluformerModel
         >>> 
         >>> model = GluformerModel(config={
-        ...     "project_name": "sentinella",
+        ...     "project_name": "demo",
         ...     "experiment_name": "gluformer_v1",
         ...     "epochs": 100,
         ...     "learning_rate": 1e-4,

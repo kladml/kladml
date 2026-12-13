@@ -20,7 +20,7 @@ class ProjectLogger(Callback):
     Log format: JSON lines (one JSON object per line) for easy parsing.
     
     Example:
-        >>> logger = ProjectLogger("sentinella", "gluformer_v1", "abc123")
+        >>> logger = ProjectLogger("demo", "gluformer_v1", "abc123")
         >>> logger.log("info", "Training started", {"epochs": 100})
     """
     
