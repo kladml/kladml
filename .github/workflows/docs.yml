@@ -7,13 +7,13 @@ on:
     paths:
       - "docs/**"
       - "mkdocs.yml"
-      - "requirements.txt"
+      - "requirements-docs.txt"
       - ".python-version"
   pull_request:
     paths:
       - "docs/**"
       - "mkdocs.yml"
-      - "requirements.txt"
+      - "requirements-docs.txt"
       - ".python-version"
   workflow_dispatch:
 
@@ -30,6 +30,6 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r requirements-docs.txt
       - name: Build docs
         run: mkdocs build --strict
