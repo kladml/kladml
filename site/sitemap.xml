@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://docs.kladml.marrusso.dev/</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.kladml.marrusso.dev/architecture/</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.kladml.marrusso.dev/cli/</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.kladml.marrusso.dev/core_concepts/</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.kladml.marrusso.dev/deployment/</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.kladml.marrusso.dev/getting_started/</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.kladml.marrusso.dev/roadmap/</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+</urlset>
