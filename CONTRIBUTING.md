@@ -71,3 +71,19 @@ If you find a bug, please open an issue on GitHub including:
 ## Feature Requests
 
 We welcome new ideas! Open an issue with the "enhancement" label to discuss your proposal before starting implementation.
+
+## Documentation
+
+The site is built by MkDocs and served by a Cloudflare Worker (`wrangler.jsonc`), at
+`https://docs.kladml.marrusso.dev/`.
+
+```bash
+pip install -r requirements-docs.txt
+mkdocs build --strict          # what CI runs on every pull request
+mkdocs serve                   # local preview
+npx wrangler deploy            # publish the contents of site/ to the Worker
+```
+
+A push to `main` that touches `docs/` publishes automatically once
+`CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` exist as repository secrets; without them the
+workflow only builds.
