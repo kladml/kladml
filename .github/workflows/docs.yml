@@ -1,4 +1,4 @@
-name: Docs build
+name: Docs
 
 on:
   push:
@@ -18,10 +18,10 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  build:
+  docs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -31,5 +31,8 @@ jobs:
           python-version: "3.11"
       - name: Install dependencies
         run: pip install -r requirements-docs.txt
-      - name: Build docs
+      - name: Build (strict)
         run: mkdocs build --strict
+      - name: Deploy
+        if: github.event_name != 'pull_request'
+        run: mkdocs gh-deploy --force
