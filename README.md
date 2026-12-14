@@ -12,6 +12,9 @@ them.
 > It also tracked the six architectures of the
 > [OrchID-OSR](https://osr.marrusso.dev) thesis experiments, which is what the numbers in that work
 > were recorded with.
+>
+> The package is on PyPI up to 0.13.2 and is archived there: `pip install kladml` keeps working,
+> but there will be no further releases.
 
 ---
 
