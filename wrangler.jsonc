@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "kladml",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}
