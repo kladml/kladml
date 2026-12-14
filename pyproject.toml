@@ -76,10 +76,10 @@ all = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/kladml/kladml"
+Homepage = "https://github.com/marcello-russo/kladml"
 Documentation = "https://docs.kladml.marrusso.dev/"
-Repository = "https://github.com/kladml/kladml.git"
-Issues = "https://github.com/kladml/kladml/issues"
+Repository = "https://github.com/marcello-russo/kladml.git"
+Issues = "https://github.com/marcello-russo/kladml/issues"
 
 [project.scripts]
 kladml = "kladml.cli.main:app"

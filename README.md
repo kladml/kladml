@@ -193,7 +193,7 @@ The project is not actively maintained, so issues and pull requests may go unans
 to take it further, fork it: the interfaces are the part worth keeping, and they are small.
 
 ```bash
-git clone https://github.com/kladml/kladml.git
+git clone https://github.com/marcello-russo/kladml.git
 cd kladml
 pip install -e ".[dev]"
 pytest

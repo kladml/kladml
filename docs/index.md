@@ -4,7 +4,7 @@
 
 > **Status: experimental, unmaintained since February 2026.** These pages describe the last release
 > (0.13.1). Some commands below are older than the code; the
-> [README](https://github.com/kladml/kladml#readme) is the source of truth.
+> [README](https://github.com/marcello-russo/kladml#readme) is the source of truth.
 
 ---
 
@@ -79,6 +79,6 @@ kladml quickstart --data my_data.csv
 
 ## Links
 
-- [GitHub Repository](https://github.com/kladml/kladml)
+- [GitHub Repository](https://github.com/marcello-russo/kladml)
 - [PyPI Package](https://pypi.org/project/kladml/)
-- [Report Issues](https://github.com/kladml/kladml/issues)
+- [Report Issues](https://github.com/marcello-russo/kladml/issues)

@@ -115,12 +115,12 @@ These are being considered but not yet planned:
 
 Want to help shape the roadmap? 
 
-- 💡 [Open a Feature Request](https://github.com/kladml/kladml/issues/new)
-- 🐛 [Report a Bug](https://github.com/kladml/kladml/issues)
-- 🤝 [Contribute Code](https://github.com/kladml/kladml/blob/main/CONTRIBUTING.md)
+- 💡 [Open a Feature Request](https://github.com/marcello-russo/kladml/issues/new)
+- 🐛 [Report a Bug](https://github.com/marcello-russo/kladml/issues)
+- 🤝 [Contribute Code](https://github.com/marcello-russo/kladml/blob/main/CONTRIBUTING.md)
 
 ---
 
 ## Changelog
 
-See [CHANGELOG.md](https://github.com/kladml/kladml/blob/main/CHANGELOG.md) for detailed version history.
+See [CHANGELOG.md](https://github.com/marcello-russo/kladml/blob/main/CHANGELOG.md) for detailed version history.

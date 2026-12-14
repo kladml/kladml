@@ -1,8 +1,8 @@
 site_name: KladML
 site_url: https://docs.kladml.marrusso.dev/
 site_description: Build ML pipelines with pluggable backends. Simple. Modular. Yours.
-repo_url: https://github.com/kladml/kladml
-repo_name: kladml/kladml
+repo_url: https://github.com/marcello-russo/kladml
+repo_name: marcello-russo/kladml
 
 theme:
   name: material
@@ -45,6 +45,6 @@ markdown_extensions:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/kladml/kladml
+      link: https://github.com/marcello-russo/kladml
     - icon: fontawesome/brands/python
       link: https://pypi.org/project/kladml/
